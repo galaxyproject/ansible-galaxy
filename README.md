@@ -475,10 +475,10 @@ Install Galaxy as per the current production server best practices:
           workers: 2
           # Other options that will be passed to gunicorn
           # This permits setting of 'secure' headers like REMOTE_USER (and friends)
-          # https://docs.gunicorn.org/en/stable/settings.html#forwarded-allow-ips
+          # https://gunicorn.org/reference/settings/#forwarded_allow_ips
           extra_args: '--forwarded-allow-ips="*"'
           # This lets Gunicorn start Galaxy completely before forking which is faster.
-          # https://docs.gunicorn.org/en/stable/settings.html#preload-app
+          # https://gunicorn.org/reference/settings/#preload_app
           preload: true
         celery:
           concurrency: 2
