@@ -1,0 +1,11 @@
+# Python 3 support
+pip_virtualenv_command: /usr/bin/python3.14 -m venv
+
+galaxy_server_dir: /opt/galaxy/server
+
+galaxy_root: /opt/galaxy
+
+galaxy_user: ifrgalxy
+
+# galaxy latest commit 12:20 on monday 7th dec 2026
+galaxy_commit_id: a520ecdfc9241d6eda99346623a82add141df21e
